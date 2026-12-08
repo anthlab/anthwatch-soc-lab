@@ -1,0 +1,14 @@
+timestamp_utc,rule_id,level,event,agent,request_id,nota
+2026-12-08T17:41:47.261+0000,110500,3,auth_required,anthwatch-server,f8236aa8dd809058,Recepcion real del agente
+2026-12-08T17:52:25.832+0000,110501,5,login_failed,anthwatch-server,b994eae9ff799494,Prueba manual HTTP 401
+2026-12-08T17:57:51.945+0000,110501,5,login_failed,anthwatch-server,9ffd9276fe2ec532,Pruebas con Hydra segun terminal local
+2026-12-08T17:57:53.005+0000,110501,5,login_failed,anthwatch-server,bf0a5ba4c65b4cc4,Pruebas con Hydra segun terminal local
+2026-12-08T17:57:58.066+0000,110501,5,login_failed,anthwatch-server,53a37d20b18d21b2,Pruebas con Hydra segun terminal local
+2026-12-08T17:57:58.066+0000,110506,5,rate_limited,anthwatch-server,da42d00f71a7e11,Primer bloqueo observado
+2026-12-08T17:59:25.838+0000,110506,5,rate_limited,anthwatch-server,c565dbaf2de1209c,Nueve pruebas curl ya bloqueadas
+2026-12-08T17:59:31.843+0000,110506,5,rate_limited,anthwatch-server,1b5989092857473f,Prueba posterior
+2026-12-08T17:59:32.577+0000,110506,5,rate_limited,anthwatch-server,0171a80d679e817c,Prueba posterior
+2026-12-08T17:59:33.843+0000,110506,5,rate_limited,anthwatch-server,9f8a54d335394542,Prueba posterior
+2026-12-08T18:23:49.179+0000,110501,5,login_failed,anthwatch-server,2a24fa07f09ad578,Correo con comilla HTTP 401
+2026-12-08T18:24:47.181+0000,110503,3,validation_failed,anthwatch-server,3fa300636552a0e9,Entrada invalida HTTP 422
+2026-12-08T18:32:52.317+0000,110502,6,access_denied,anthwatch-server,bb3c14eb8909e9d1,GET ajeno incident 8 HTTP 404
