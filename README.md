@@ -23,6 +23,7 @@
 | 003 | `100100` (propia) | `T1110.001`, `T1078` | Regla propia, controles negativos y diagnóstico de ingesta | Tres fallos + éxito en 23 s; revalidación con salidas completas y control temporal de 130 s | [Correlación SSH](docs/casos/003-ssh-fallos-seguidos-de-exito.md) |
 | 004 | `100110`, `100111`, `100112` (propias) | `T1110` en `100110` | Decodificación de aplicación y correlación por IP | Ráfaga de fallos, acceso posterior desde la misma IP y exportación externa verificados con registros de un portal simulado | [Portal de nóminas](docs/casos/004-portal-nominas.md) |
 | 005 | `5503`, `5404`, `5901–5903`, `550`, `553`, `554` | `T1548.003` en la alerta `5404` | Triaje de cambios de archivos, cuentas y sudo | FIM en tiempo real, ciclo de una cuenta de prueba y fallos de sudo observados | [Cobertura y triaje](docs/casos/005-fim-usuarios-sudo.md) |
+| 006 | `110501`, `110506`, `110502` (Vigía) | `T1110` como referencia para los intentos de credenciales, no etiquetado en estas reglas | Detección web, rate limiting, correlación de HTTP con alertas e IDOR | HTTP 401/429/404 y alertas reales; sin compromiso demostrado | [Vigía: ataques web](docs/casos/006-ataques-web-vigia.md) |
 
 ## Investigación y documentación
 
